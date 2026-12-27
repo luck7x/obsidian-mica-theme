@@ -1,0 +1,7 @@
+{
+  "name": "obsidian-mica-theme",
+  "displayName": "Obsidian Mica",
+  "version": "1.0.0",
+  "description": "Native Antigravity theme recreating Obsidian Liquid Mica (dark) and Daylight Blinds (light) palettes and wallpapers with zero JS overhead.",
+  "logo": "assets/logo.svg"
+}

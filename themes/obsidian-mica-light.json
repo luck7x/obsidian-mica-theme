@@ -1,0 +1,57 @@
+{
+  "id": "obsidian-mica-light",
+  "label": "Obsidian Mica",
+  "mode": "light",
+  "seeds": {
+    "background": "#F6F4EE",
+    "foreground": "#1C1814",
+    "primary": "#2459D1",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#26488A",
+    "sidebar": "#EBE6DC",
+    "card": "#FFFFFF",
+    "homeGlow": "#CFA76B38",
+    "border": "#2A20141C",
+    "cardBorder": "#2A201426",
+    "sidebarStrong": "#E1DACD",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#2A201433",
+    "cardBorderStrong": "#2A201440",
+    "link": "#1D4ED8",
+    "success": "#15803D",
+    "warning": "#B45309",
+    "error": "#DC2626"
+  },
+  "syntax": {
+    "comment": "#6B645A",
+    "punctuation": "#5A5247",
+    "property": "#1D4ED8",
+    "deleted": "#C81E1E",
+    "inserted": "#15803D",
+    "tag": "#B83227",
+    "constant": "#6D28D9",
+    "number": "#B45309",
+    "string": "#157347",
+    "attrName": "#1E40AF",
+    "builtin": "#0E7490",
+    "operator": "#524B42",
+    "variable": "#1C1814",
+    "attrValue": "#157347",
+    "keyword": "#6D28D9",
+    "function": "#1D4ED8",
+    "className": "#9A5B13",
+    "regex": "#B45309"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/daylight-blinds-light.png",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/daylight-blinds-light.png",
+      "rendering": "auto",
+      "opacity": 0.42
+    }
+  }
+}

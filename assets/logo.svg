@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="14" y1="14" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#172238"/>
+      <stop offset="55%" stop-color="#0D111C"/>
+      <stop offset="100%" stop-color="#090A0F"/>
+    </linearGradient>
+    <radialGradient id="mica1" cx="0.68" cy="0.34" r="0.52">
+      <stop offset="0%" stop-color="#8AB4F8" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#4C8DF6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4C8DF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mica2" cx="0.34" cy="0.68" r="0.48">
+      <stop offset="0%" stop-color="#CFA76B" stop-opacity="0.48"/>
+      <stop offset="60%" stop-color="#9B72CB" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#9B72CB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="facet" x1="36" y1="24" x2="94" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCE8FF" stop-opacity="0.92"/>
+      <stop offset="48%" stop-color="#7AA7F8" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#E6C894" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#bg)" stroke="#8AB4F8" stroke-opacity="0.42" stroke-width="2"/>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#mica1)"/>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#mica2)"/>
+  <polygon points="64,26 94,54 64,102 34,54" fill="#121828" fill-opacity="0.68" stroke="url(#facet)" stroke-width="2.4" stroke-linejoin="round"/>
+  <polyline points="34,54 64,62 94,54" fill="none" stroke="#DCE8FF" stroke-opacity="0.65" stroke-width="1.6"/>
+  <line x1="64" y1="26" x2="64" y2="102" stroke="#8AB4F8" stroke-opacity="0.52" stroke-width="1.5"/>
+</svg>
